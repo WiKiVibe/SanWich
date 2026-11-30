@@ -70,7 +70,7 @@ SanWich 為 Windows 原生桌面軟體，處理速度取決於本機硬體配置
 
 ---
 
-## 下載與安裝指引（公測階段）
+## 下載與安裝指引
 
 > [!NOTE]
 > SanWich V3 目前處於公開測試準備階段。主程式與 AI 運算環境分開存放，更新主程式時無需反覆下載大型運算環境。
@@ -79,13 +79,13 @@ SanWich 為 Windows 原生桌面軟體，處理速度取決於本機硬體配置
 請至 [WiKiVibe 官網](https://wikivibe.win/?app=sanwich) 下載 SanWich。
 
 ### 2. 解壓縮與初次設定
-1. 將 `SanWich_v3.0.0-beta.7_App_Lightweight.zip` 解壓縮到可寫入的資料夾，開啟其中 `SanWich` 資料夾內的 `SanWich.exe`。
+1. 將 `SanWich_v3.0.0_App_Lightweight.zip` 解壓縮到可寫入的資料夾，開啟其中 `SanWich` 資料夾內的 `SanWich.exe`。
 2. 首次開啟會顯示教學，並檢查運算環境與所選模型；可依畫面提示在教學期間下載所需檔案。
 3. 若已另外下載運算環境，可在準備畫面按「載入模型包」，選取 `SanWich_AI_Engine_CUDA12_v3.zip`；程式會先校驗檔案完整性再安裝。
 4. 純本機語音辨識（單一來源 5 分鐘內）不需登入；使用 AI 校對時，請在「版本與授權」以電子郵件取得驗證碼並登入（Free 方案無需輸入 KEY）。
 5. 移動程式時請保留整個 `SanWich` 資料夾，不要單獨搬移 EXE。
 
-*詳細圖文與疑難排解請參閱 [公測快速上手指南](docs/BETA_QUICK_START.md)。*
+*詳細圖文與疑難排解請參閱 [快速上手指南](docs/BETA_QUICK_START.md)。*
 
 ---
 

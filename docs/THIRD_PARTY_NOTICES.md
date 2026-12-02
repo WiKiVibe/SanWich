@@ -5,6 +5,7 @@ SanWich 使用下列第三方元件。各元件依其各自的授權條款提供
 | 元件 | 用途 | 授權 | 官方資訊 |
 |---|---|---|---|
 | Qt for Python（PySide6、Shiboken6），含 Qt Core、Gui、Widgets、Multimedia | 應用程式介面與影音播放 | LGPLv3 | [Qt for Python](https://doc.qt.io/qtforpython-6/)、[Qt 授權說明](https://doc.qt.io/qt-6/licensing.html) |
+| Qt WebEngine（以 Chromium 為基礎，含 Chromium 所含第三方元件） | 內嵌 YouTube 播放器（指定範圍時選段） | LGPLv3；Chromium 元件依各自授權 | [Qt WebEngine 授權說明](https://doc.qt.io/qt-6/qtwebengine-licensing.html) |
 | Qt Multimedia 所含第三方元件（可能包含 FFmpeg 及其他寬鬆授權函式庫） | 影音播放 | 依各元件授權 | [Qt Multimedia](https://doc.qt.io/qt-6/qtmultimedia-index.html) |
 | FFmpeg（LGPL 相容建置） | 音訊轉檔、預覽畫格擷取與字幕燒錄 | LGPL | [FFmpeg 授權說明](https://ffmpeg.org/legal.html) |
 | yt-dlp | 線上影片音訊取得 | Unlicense | [yt-dlp LICENSE](https://github.com/yt-dlp/yt-dlp/blob/master/LICENSE) |

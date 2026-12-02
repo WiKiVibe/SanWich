@@ -1,8 +1,71 @@
 {
   "schema": 1,
   "product": "SanWich",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "releases": [
+    {
+      "version": "3.0.1",
+      "tag": "v3.0.1",
+      "date": "2026-12-02",
+      "prerelease": false,
+      "build_id": "20261202-1825-df35cfe",
+      "notes_zh": [
+        "新增：YouTube 選「指定範圍」後，會在程式裡開啟播放器，可以邊看邊按 I／O 設定入點和出點",
+        "修正：用 YouTube 網址指定範圍轉寫長影片（例如數小時的直播）時，影片預覽會停在 5% 很久",
+        "改善：顯示卡記憶體 10GB 以上時，本機 AI 校對可以放進更長的「本次補充資料」",
+        "改善：「版本與授權」視窗只顯示版本號，在版本號上按右鍵可以複製完整版本資訊"
+      ],
+      "upgrade_notes_zh": [
+        "從 3.0.0 或 beta.8 升級：程式開啟後會自動提示有新版，按「立即更新」即可，只會下載有變動的部分；也可以到「版本與授權」按「套用更新檔」，選擇 SanWich_Update_v3.0.1.zip。",
+        "如果程式沒有跳出更新提示，請到官網下載完整安裝包。",
+        "AI 運算環境沿用 v3，不需要重新下載。"
+      ],
+      "known_issues_zh": [
+        "程式尚未購買程式碼簽章憑證，第一次開啟時 Windows 會出現「Windows 已保護您的電腦」，處理方式見快速上手指南。"
+      ],
+      "requires_engine": "SanWich_AI_Engine_CUDA12_v3.zip",
+      "assets": [
+        {
+          "name": "SanWich_AI_Engine_CUDA12_v3.zip",
+          "role": "engine",
+          "size": 3336129472,
+          "sha256": "d12dc030b69ef84f26fbc0a69fe3d5da10e7c645b5a075fa08610d55b4a7d90a",
+          "urls": {}
+        },
+        {
+          "name": "SanWich_Update_v3.0.1.zip",
+          "role": "update",
+          "size": 552578254,
+          "sha256": "e78c134b7740acb2aec3e3bf4624beca4aeb732dab9549ea337a0211cf5e248d",
+          "urls": {}
+        },
+        {
+          "name": "SanWich_Update_v3.0.1_from_v3.0.0-beta.8.zip",
+          "role": "update",
+          "size": 100390945,
+          "sha256": "d815ecbccc074a6bdbc77253a97fa72c3795da6d4fa9c2233d1e5dfb1be5bd1f",
+          "urls": {}
+        },
+        {
+          "name": "SanWich_Update_v3.0.1_from_v3.0.0.zip",
+          "role": "update",
+          "size": 100389825,
+          "sha256": "3194795ba058772de640b2d85ffcaf17588135b563a2e3260df8d31a60b9bb70",
+          "urls": {}
+        },
+        {
+          "name": "SanWich_v3.0.1_App_Lightweight.zip",
+          "role": "app",
+          "size": 552382336,
+          "sha256": "ad9aa721a23a5d6a6e65d568fdbc73ac8de2765e939bce75585c3a53a102450a",
+          "urls": {}
+        }
+      ],
+      "published_to": {
+        "huggingface": true,
+        "github_release": true
+      }
+    },
     {
       "version": "3.0.0",
       "tag": "v3.0.0",
@@ -237,5 +300,5 @@
       }
     }
   ],
-  "latest": "3.0.0"
+  "latest": "3.0.1"
 }

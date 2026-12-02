@@ -63,7 +63,8 @@
       ],
       "published_to": {
         "huggingface": true,
-        "github_release": true
+        "github_release": true,
+        "website": true
       }
     },
     {

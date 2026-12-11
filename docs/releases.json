@@ -1,8 +1,74 @@
 {
   "schema": 1,
   "product": "SanWich",
-  "updated": "2026-12-02",
+  "updated": "2026-12-11",
   "releases": [
+    {
+      "version": "3.0.2",
+      "tag": "v3.0.2",
+      "date": "2026-12-11",
+      "prerelease": false,
+      "build_id": "20261211-0527-76e3a28",
+      "notes_zh": [
+        "改善：補充資料寫的專有名詞，辨識出唸法相同的字會直接換成你的寫法；沒開 AI 時，換過的句子在字幕工作台也會標出來",
+        "改善：說話時重複的句子不會再被漏掉",
+        "改善：AI 校對不再把「的」改成「地」，也不會互換「數據／資料」「程序／程式」",
+        "改善：雲端 AI 校對與字級對齊更快，進度條會顯示大約還要幾分鐘",
+        "改善：AI 校對失敗時會跳出提示並說明原因，字幕照常產生；完成視窗的說明更簡潔",
+        "改善：快捷鍵清單可以搜尋，「軟體設定」視窗更精簡"
+      ],
+      "upgrade_notes_zh": [
+        "從 3.0.1、3.0.0 或 beta.8 升級：程式開啟後會自動提示有新版，按「立即更新」即可，只會下載有變動的部分；也可以到「版本與授權」按「套用更新檔」，選擇 SanWich_Update_v3.0.2.zip。",
+        "如果程式沒有跳出更新提示，請到官網下載完整安裝包。",
+        "已安裝的 AI 運算環境不需要重新下載，程式會自動換上新的字級對齊元件；新安裝請使用 SanWich_AI_Engine_CUDA12_v3.1.zip。"
+      ],
+      "known_issues_zh": [
+        "程式尚未購買程式碼簽章憑證，第一次開啟時 Windows 會出現「Windows 已保護您的電腦」，處理方式見快速上手指南。"
+      ],
+      "requires_engine": "SanWich_AI_Engine_CUDA12_v3.1.zip",
+      "assets": [
+        {
+          "name": "SanWich_AI_Engine_CUDA12_v3.1.zip",
+          "role": "engine",
+          "size": 3336144969,
+          "sha256": "0995b0addf02a1cd8a697d2486cc1d4f26e411e5024819a5a864fdbaae5013d1"
+        },
+        {
+          "name": "SanWich_Update_v3.0.2.zip",
+          "role": "update",
+          "size": 552961928,
+          "sha256": "6d1ee625b6c186a79c37acd3e02ff7941aca2934c5d7da6110aaf5c66709dd31"
+        },
+        {
+          "name": "SanWich_Update_v3.0.2_from_v3.0.0-beta.8.zip",
+          "role": "update",
+          "size": 101243131,
+          "sha256": "d2de5f1271543a45bf23864caa1840065c5dc42927094ea618d21bc0b77270fa"
+        },
+        {
+          "name": "SanWich_Update_v3.0.2_from_v3.0.0.zip",
+          "role": "update",
+          "size": 101242011,
+          "sha256": "2062d7919ff8189b113d928bec63afea89148005e9a2a3c16f545f328727fd1b"
+        },
+        {
+          "name": "SanWich_Update_v3.0.2_from_v3.0.1.zip",
+          "role": "update",
+          "size": 8225393,
+          "sha256": "20564fe5f9db208af8eae9c59db2942a009998068015277e24ee9ca349750c91"
+        },
+        {
+          "name": "SanWich_v3.0.2_App_Lightweight.zip",
+          "role": "app",
+          "size": 552765970,
+          "sha256": "73a4ac751d5a2c225897403bbbb37d6e163ee393202c392c4436b47de0b51c14"
+        }
+      ],
+      "published_to": {
+        "huggingface": true,
+        "github_release": true
+      }
+    },
     {
       "version": "3.0.1",
       "tag": "v3.0.1",
@@ -301,5 +367,5 @@
       }
     }
   ],
-  "latest": "3.0.1"
+  "latest": "3.0.2"
 }
